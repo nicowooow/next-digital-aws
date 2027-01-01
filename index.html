@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camisetas</title>
+    <style>
+        #productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+        }
+
+        .producto img {
+            width: 100%;
+            aspect-ratio: 1;
+            object-fit: cover;
+        }
+    </style>
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <main>
+        <h1>Camisetas</h1>
+        <section id="productos" aria-label="Catálogo de camisetas"></section>
+        <section id="carrito" aria-label="Carrito de compras">
+            <h2>Carrito de compras</h2>
+            <ul id="lista-carrito"></ul>
+            <p>Total: $<span id="total">0.00</span></p>
+            <button id="vaciar-carrito">Vaciar carrito</button>
+            <button id="btn-pedido">Realizar pedido</button>
+
+            <h2>Mis pedidos</h2>
+            <ul id="lista-pedidos"></ul>
+        </section>
+    </main>
+</body>
+
+</html>
