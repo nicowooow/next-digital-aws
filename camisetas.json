@@ -1,0 +1,26 @@
+[
+  {
+    "nombre": "Camiseta clásica blanca",
+    "precio": 19.99,
+    "talla": "M",
+    "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "nombre": "Camiseta clásica negra",
+    "precio": 19.99,
+    "talla": "L",
+    "src": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "nombre": "Camisetas simples ",
+    "precio": 24.99,
+    "talla": "S",
+    "src": "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "nombre": "Camiseta verde",
+    "precio": 24.99,
+    "talla": "XL",
+    "src": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600&auto=format&fit=crop&q=80"
+  }
+]
